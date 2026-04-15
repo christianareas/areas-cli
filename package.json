@@ -1,0 +1,38 @@
+{
+	"name": "areas-cli",
+	"version": "0.1.0",
+	"description": "Areas CLI is a command-line interface for technical writer and agents. 💥",
+	"keywords": [
+		"cli",
+		"docs",
+		"linting",
+		"vale",
+		"documentation",
+		"technical-writing"
+	],
+	"homepage": "https://areas.me",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/christianareas/areas-cli.git"
+	},
+	"bugs": {
+		"url": "https://github.com/christianareas/areas-cli/issues"
+	},
+	"license": "MIT",
+	"author": "Christian Areas <christian@areas.me>",
+	"type": "module",
+	"bin": {
+		"areas": "dist/cli.js"
+	},
+	"scripts": {
+		"build": "tsc",
+		"prepublishOnly": "npm run build"
+	},
+	"files": [
+		"dist"
+	],
+	"devDependencies": {
+		"@types/node": "^22.0.0",
+		"typescript": "^5.6.0"
+	}
+}
